@@ -1,0 +1,2 @@
+-  mesh compression using ParallelogramPrediction etc.
+-  data compression using ANS algorithm
